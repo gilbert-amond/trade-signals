@@ -1,0 +1,32 @@
+{
+  "id": "btc-20261130-0702-short",
+  "symbol": "BTC-USD",
+  "direction": "short",
+  "entries": [
+    {
+      "from": 59829,
+      "to": 60039,
+      "sizePct": 0.4
+    },
+    {
+      "from": 60039,
+      "to": 60249,
+      "sizePct": 0.4
+    },
+    {
+      "from": 60249,
+      "to": 60548,
+      "sizePct": 0.2
+    }
+  ],
+  "stopLoss": 61000,
+  "targets": [
+    58200,
+    57208,
+    55106
+  ],
+  "invalidation": 60928,
+  "validUntil": "2026-11-30T04:02:00Z",
+  "sourceUrl": "https://eadn-wc05-13292829.nxedge.io/wp-content/uploads/2026/11/BTC-1-HOUR-11.28.2026-2.png",
+  "notes": "11.28 차트 주황 4파 삼각형 e파 60,928(03:15 KST) 완료 판단, 06시 1H봉 59,405로 MA20·MA50 아래 마감+LH/LL → 주황 5파 숏. 진입=60,928→59,150 되돌림 .382~.786(직접 계산), SL 61,000"
+}
