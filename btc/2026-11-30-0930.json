@@ -1,0 +1,32 @@
+{
+  "id": "btc-20261130-0930-short",
+  "symbol": "BTC-USD",
+  "direction": "short",
+  "entries": [
+    {
+      "from": 59829,
+      "to": 60039,
+      "sizePct": 0.4
+    },
+    {
+      "from": 60039,
+      "to": 60249,
+      "sizePct": 0.4
+    },
+    {
+      "from": 60928,
+      "to": 61800,
+      "sizePct": 0.2
+    }
+  ],
+  "stopLoss": 62200,
+  "targets": [
+    58179,
+    57208,
+    55106
+  ],
+  "invalidation": 62140,
+  "validUntil": "2026-11-30T06:30:00Z",
+  "sourceUrl": "https://cwcount.com/wp-content/uploads/2026/11/BTC-11.30.2026.mp4",
+  "notes": "11.30 영상: 주 시나리오 빨강 e파 초록 c로 60,927 상향 돌파 후 주황 5파 하락, 대안 60,927에서 e·4파 완료(50/50). 손절 62,200은 삼각형 c 62,140 위(직접 계산). 58,179 이탈은 첫 하락 신호, 57,208 이탈은 확인"
+}
