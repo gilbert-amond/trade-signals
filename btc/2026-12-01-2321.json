@@ -1,0 +1,32 @@
+{
+  "id": "btc-20261201-2322-short",
+  "symbol": "BTC-USD",
+  "direction": "short",
+  "entries": [
+    {
+      "from": 59829,
+      "to": 60039,
+      "sizePct": 0.4
+    },
+    {
+      "from": 60039,
+      "to": 60249,
+      "sizePct": 0.4
+    },
+    {
+      "from": 60928,
+      "to": 61800,
+      "sizePct": 0.2
+    }
+  ],
+  "stopLoss": 62200,
+  "targets": [
+    58179,
+    57208,
+    55106
+  ],
+  "invalidation": 62140,
+  "validUntil": "2026-12-01T20:22:00Z",
+  "sourceUrl": "https://cwcount.com/wp-content/uploads/2026/12/BTC-12.1.2026-2nd-Update.mp4",
+  "notes": "만료 임박 재게시(내용 동일). 12.1 2nd Update: 대안 e 고점 61,438(62,140 아래) 이후 주황 5파 하락 예상. 손절 62,200은 삼각형 c 62,140 위(직접 계산). T1 58,179 닿음"
+}
