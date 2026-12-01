@@ -1,0 +1,32 @@
+{
+  "id": "btc-20261202-0819-short",
+  "symbol": "BTC-USD",
+  "direction": "short",
+  "entries": [
+    {
+      "from": 60200,
+      "to": 60500,
+      "sizePct": 0.4
+    },
+    {
+      "from": 60500,
+      "to": 60900,
+      "sizePct": 0.4
+    },
+    {
+      "from": 60900,
+      "to": 61350,
+      "sizePct": 0.2
+    }
+  ],
+  "stopLoss": 61550,
+  "targets": [
+    59188,
+    57776,
+    55106
+  ],
+  "invalidation": 61437,
+  "validUntil": "2026-12-02T05:19:00Z",
+  "sourceUrl": "https://cwcount.com/wp-content/uploads/2026/12/BTC-12.1.2026-3rd-Update.mp4",
+  "notes": "12.1 3rd Update: 주황 4파 삼각형 초록 e 61,437 완료, 주황 5파 하락. 59,188 이탈 첫 단서, 57,776 확인. 61,437 위면 무효. 손절 61,550 직접 계산. 만료 전 동일 내용 재게시"
+}
