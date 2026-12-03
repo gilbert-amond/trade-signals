@@ -1,32 +1,32 @@
 {
-  "id": "btc-20261203-1657-short",
+  "id": "btc-20261203-2108-short",
   "symbol": "BTC-USD",
   "direction": "short",
   "entries": [
     {
-      "from": 60200,
-      "to": 60500,
+      "from": 53800,
+      "to": 54200,
       "sizePct": 0.4
     },
     {
-      "from": 60500,
-      "to": 60900,
+      "from": 54200,
+      "to": 54600,
       "sizePct": 0.4
     },
     {
-      "from": 60900,
-      "to": 61350,
+      "from": 54600,
+      "to": 54900,
       "sizePct": 0.2
     }
   ],
-  "stopLoss": 61550,
+  "stopLoss": 55700,
   "targets": [
-    59188,
-    57776,
-    55106
+    52020,
+    51577,
+    50703
   ],
-  "invalidation": 61437,
-  "validUntil": "2026-12-03T13:57:00Z",
-  "sourceUrl": "https://cwcount.com/wp-content/uploads/2026/12/BTC-1-HOUR-12.2.2026.png",
-  "notes": "12.2 영상·차트: 주황 4파 e 61,437 완료, 주황 5파 하락. 59,188·57,776 닿음, 57,208 이탈 확인. 61,437 위면 무효. 손절 61,550 직접 계산. 만료 전 동일 내용 재게시"
+  "invalidation": 55293,
+  "validUntil": "2026-12-03T18:08:00Z",
+  "sourceUrl": "https://eadn-wc05-13292829.nxedge.io/wp-content/uploads/2026/12/BTC-1-HOUR-12.3.2026.png",
+  "notes": "12.3 2nd Update 영상·1H/4H/일봉 차트: 분홍 3파 52,020 부근 마무리, 분홍 4파 반등 후 분홍 5파 하락. 반등 구간(분홍 3파 .236~.382, 직접 계산) 숏. 손절 55,700·무효화 .5 55,293·목표 51,577/50,703 직접 계산"
 }
