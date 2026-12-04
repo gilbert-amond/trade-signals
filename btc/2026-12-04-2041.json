@@ -1,0 +1,32 @@
+{
+  "id": "btc-20261204-2042-short",
+  "symbol": "BTC-USD",
+  "direction": "short",
+  "entries": [
+    {
+      "from": 53600,
+      "to": 54100,
+      "sizePct": 0.4
+    },
+    {
+      "from": 54100,
+      "to": 54600,
+      "sizePct": 0.4
+    },
+    {
+      "from": 54600,
+      "to": 54900,
+      "sizePct": 0.2
+    }
+  ],
+  "stopLoss": 55300,
+  "targets": [
+    52020,
+    50001,
+    46460
+  ],
+  "invalidation": 55003,
+  "validUntil": "2026-12-04T17:42:00Z",
+  "sourceUrl": "https://cwcount.com/wp-content/uploads/2026/12/BTC-12.4.2026-2nd-Update.mp4",
+  "notes": "12.4 2nd Update 영상: 50,727 이탈로 분홍 3파 연장, 분홍 엔딩 다이아고널(주황 5파 내부). 분홍 4파 반등(.382 54,103) 숏, 분홍 5파 목표 46,460. 55,003 위면 다이아고널 무효(마이너 골드 4파 반등). 손절 55,300 직접 계산"
+}
