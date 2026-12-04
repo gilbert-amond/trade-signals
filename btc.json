@@ -1,32 +1,32 @@
 {
-  "id": "btc-20261204-1816-short",
+  "id": "btc-20261204-2042-short",
   "symbol": "BTC-USD",
   "direction": "short",
   "entries": [
     {
-      "from": 53800,
-      "to": 54200,
+      "from": 53600,
+      "to": 54100,
       "sizePct": 0.4
     },
     {
-      "from": 54200,
+      "from": 54100,
       "to": 54600,
       "sizePct": 0.4
     },
     {
       "from": 54600,
-      "to": 55100,
+      "to": 54900,
       "sizePct": 0.2
     }
   ],
-  "stopLoss": 55700,
+  "stopLoss": 55300,
   "targets": [
     52020,
-    50727,
+    50001,
     46460
   ],
-  "invalidation": 55293,
-  "validUntil": "2026-12-04T15:16:00Z",
-  "sourceUrl": "https://eadn-wc05-13292829.nxedge.io/wp-content/uploads/2026/12/BTC-1-HOUR-12.4.2026.png",
-  "notes": "12.4 영상·차트: 분홍 3파 50,727 완료, 분홍 4파 반등(.382 54,103/.5 55,145) 후 분홍 5파가 50,727 아래로, 목표 46,460(1.618). 반등 구간 숏. 손절 55,700·무효화 55,293 직접 계산. 만료 임박으로 같은 내용 재게시(18:16)"
+  "invalidation": 55003,
+  "validUntil": "2026-12-04T17:42:00Z",
+  "sourceUrl": "https://cwcount.com/wp-content/uploads/2026/12/BTC-12.4.2026-2nd-Update.mp4",
+  "notes": "12.4 2nd Update 영상: 50,727 이탈로 분홍 3파 연장, 분홍 엔딩 다이아고널(주황 5파 내부). 분홍 4파 반등(.382 54,103) 숏, 분홍 5파 목표 46,460. 55,003 위면 다이아고널 무효(마이너 골드 4파 반등). 손절 55,300 직접 계산"
 }
