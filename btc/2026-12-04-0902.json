@@ -1,0 +1,32 @@
+{
+  "id": "btc-20261204-0905-short",
+  "symbol": "BTC-USD",
+  "direction": "short",
+  "entries": [
+    {
+      "from": 53800,
+      "to": 54200,
+      "sizePct": 0.4
+    },
+    {
+      "from": 54200,
+      "to": 54600,
+      "sizePct": 0.4
+    },
+    {
+      "from": 54600,
+      "to": 55100,
+      "sizePct": 0.2
+    }
+  ],
+  "stopLoss": 55700,
+  "targets": [
+    52020,
+    50727,
+    46460
+  ],
+  "invalidation": 55293,
+  "validUntil": "2026-12-04T06:05:00Z",
+  "sourceUrl": "https://cwcount.com/wp-content/uploads/2026/12/BTC-12.4.2026.mp4",
+  "notes": "12.4 영상: 빨강 3파 50,727 완료, 빨강 4파 반등(고점 55,003, ABC로 살짝 넘거나 삼각형) 후 빨강 5파가 50,727 아래로, 목표 46,460(1.618). 반등 구간 숏. 손절 55,700·무효화 55,293 직접 계산"
+}
