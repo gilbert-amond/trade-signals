@@ -1,0 +1,32 @@
+{
+  "id": "btc-20261205-1300-short",
+  "symbol": "BTC-USD",
+  "direction": "short",
+  "entries": [
+    {
+      "from": 45900,
+      "to": 46200,
+      "sizePct": 0.4
+    },
+    {
+      "from": 46200,
+      "to": 46600,
+      "sizePct": 0.4
+    },
+    {
+      "from": 46600,
+      "to": 47200,
+      "sizePct": 0.2
+    }
+  ],
+  "stopLoss": 48500,
+  "targets": [
+    42965,
+    41601,
+    38233
+  ],
+  "invalidation": 50777,
+  "validUntil": "2026-12-05T10:00:00Z",
+  "sourceUrl": "https://cwcount.com/wp-content/uploads/2026/12/BTC-12.5.2026.mp4",
+  "notes": "cwcount 12.5: 버건디 3파 41,601 완료, 4파 반등 .382 46,516 후 5파 하락 예상. 46k대 반등 숏 대기. 손절 48,500(.618 직접계산)"
+}
